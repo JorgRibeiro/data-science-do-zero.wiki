@@ -14,6 +14,8 @@ Adaptar o código principal do capítulo no notebook, adicionando comentários c
     - [ ]  Tópicos 1
     - [ ]  Tópicos 2 
 - [ ] Adicionar subtítulos no início das células
+    - [ ]  Tópicos 1
+    - [ ]  Tópicos 2 
 - [ ] Validar execução de cima para baixo
 - [ ] Limpar saídas desnecessárias
 
