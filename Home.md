@@ -23,5 +23,5 @@ experimentos e organização por capítulo.
 - [[Template-para-Sub-issue-Notebook]]
 - [[Template-para-Sub-issue-Figuras]]
 - [[Template-para-Sub-issue-Links]]
-- [[Template-para-Sub-issue-Revisão Final]]
+- [[Template-para-Sub-issue-Revisao-Final]]
 - [[Links-e-Referencias]]
