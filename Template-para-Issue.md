@@ -2,8 +2,7 @@
 
 ## Objetivo
 
-Estudar, refazer e documentar o Capítulo XX com código próprio,
-comentários em português, figuras e links organizados.
+Estudar, refazer e documentar o Capítulo XX adaptando o código do livro com comentários em português, figuras e links organizados.
 
 ## Escopo
 
