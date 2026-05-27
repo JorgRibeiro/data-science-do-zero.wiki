@@ -29,8 +29,7 @@ O notebook deve conter:
 - Títulos curtos.
 - Comentários pequenos no início das células.
 - Código refeito com estilo próprio.
-- Figuras quando fizer sentido.
-- Validações simples com `assert`, quando possível.
+- As figuras do livro adaptadas.
 
 ## Issues
 
