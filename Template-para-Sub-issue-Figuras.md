@@ -10,7 +10,7 @@ Recriar as figuras do capítulo com código próprio.
 - [ ] Criar Figura 1-2.
 - [ ] Ajustar tamanho, fonte e bordas.
 - [ ] Garantir que as figuras renderizam no notebook.
-- [ ] Conferir se a explicação no README está coerente.
+- [ ] Conferir se a explicação está coerente.
 
 ## Arquivo
 
