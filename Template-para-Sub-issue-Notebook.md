@@ -2,8 +2,8 @@
 
 ## Objetivo
 
-Refazer o código principal do capítulo no notebook, com comentários curtos
-e explicativos.
+Adaptar o código principal do capítulo no notebook, adicionando comentários curtos e subtítulos.
+
 
 ## Tarefas
 
