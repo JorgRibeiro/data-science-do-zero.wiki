@@ -9,8 +9,8 @@ Recriar as figuras do capítulo com código próprio.
 - [ ] Figura x-x
      - [ ] Gerar a figura
      - [ ] Ajustar tamanho, fonte e bordas
-     - [ ] Garantir que as figuras renderizam no notebook
-     - [ ] Conferir se foram salvas na pasta `images`
+     - [ ] Garantir que a figura renderiza no notebook
+     - [ ] Conferir se foi salva na pasta `images`
 
 ## Arquivo
 
