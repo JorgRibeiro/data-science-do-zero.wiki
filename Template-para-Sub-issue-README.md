@@ -16,4 +16,4 @@ Criar ou revisar o README do capítulo.
 
 ## Arquivo
 
-`capitulos/xx-títuloDoCapítulo/README.md`
+`capitulos/01-introducao/README.md`
