@@ -14,3 +14,4 @@ Adicionar e revisar os links relacionados ao capítulo.
 ## Arquivo
 
 `capitulos/xx-títuloDoCapítulo/README.md`
+`capitulos/xx-títuloDoCapítulo/cap_x.ipynb`
