@@ -7,12 +7,16 @@ Adaptar o código principal do capítulo no notebook, adicionando comentários c
 
 ## Tarefas
 
-- [ ] Criar estrutura inicial do notebook.
-- [ ] Adicionar dados do capítulo.
-- [ ] Reimplementar exemplos principais.
-- [ ] Adicionar comentários no início das células.
-- [ ] Validar execução de cima para baixo.
-- [ ] Limpar saídas desnecessárias.
+- [ ] Criar tópicos do capítulo no notebook
+    - [ ]  Tópicos 1
+    - [ ]  Tópicos 2
+- [ ] Adicionar dados do capítulo
+    - [ ]  Tópicos 1
+    - [ ]  Tópicos 2 
+- [ ] Adicionar subtítulos no início das células
+- [ ] Validar execução de cima para baixo
+- [ ] Limpar saídas desnecessárias
+
 
 ## Arquivo
 
