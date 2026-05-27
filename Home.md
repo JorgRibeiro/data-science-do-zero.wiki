@@ -17,6 +17,6 @@ experimentos e organização por capítulo.
 
 - [[Padrao-dos-Capitulos]]
 - [[Fluxo-de-Issues]]
-- [[Padrao-dos-Notebooks]]
+- [[Template-do-README]]
 - [[Padrao-dos-READMEs]]
 - [[Links-e-Referencias]]
