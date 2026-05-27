@@ -18,7 +18,7 @@ O README deve conter:
 - Objetivo.
 - Conceitos principais.
 - Notebooks.
-- Figuras.
+- Nome das Figuras.
 - Links do capítulo.
 - Observações pessoais.
 
