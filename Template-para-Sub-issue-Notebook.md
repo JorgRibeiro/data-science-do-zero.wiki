@@ -16,4 +16,4 @@ e explicativos.
 
 ## Arquivo
 
-`capitulos/xx-títuloDoCapítulo/README.md`
+`capitulos/xx-títuloDoCapítulo/cap_XX.ipynb`
