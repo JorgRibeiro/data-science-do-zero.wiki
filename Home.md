@@ -16,11 +16,9 @@ experimentos e organização por capítulo.
 ## Páginas importantes
 
 - [[Padrao-dos-Capitulos]]
-- [[Template-do-README]]
+- [[Prompt-do-README]]
 - [[Template-para-Issue]]
 - [[Template-para-Sub-issue-README]]
 - [[Template-para-Sub-issue-Notebook]]
 - [[Template-para-Sub-issue-Figuras]]
-- [[Template-para-Sub-issue-Links]]
 - [[Template-para-Sub-issue-Revisao-Final]]
-- [[Links-e-Referencias]]
