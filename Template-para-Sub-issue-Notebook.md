@@ -8,7 +8,7 @@ Adaptar o código principal do capítulo no notebook, adicionando comentários c
 
 - [ ] Criar as células notebook
 - [ ] Resolver os tópicos nelas
-- [ ] Adicionar subtítulos no início das células
+- [ ] Adicionar subtítulos no início dos tópicos
 - [ ] Validar execução de cima para baixo
 - [ ] Limpar saídas desnecessárias
 
