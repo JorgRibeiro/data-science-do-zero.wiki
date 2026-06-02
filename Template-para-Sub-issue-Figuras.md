@@ -1,5 +1,3 @@
-# Capítulo XX - Título do capítulo #issue-pai
-
 ## Objetivo
 
 Recriar as figuras do capítulo com código próprio.
