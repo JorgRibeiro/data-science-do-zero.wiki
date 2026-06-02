@@ -1,4 +1,4 @@
-# Capítulo XX - Título do capítulo #isssue-pai
+# Capítulo XX - Título do capítulo #issue-pai
 
 ## Objetivo
 
