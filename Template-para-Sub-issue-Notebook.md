@@ -1,5 +1,3 @@
-# Capítulo XX - Título do capítulo
-
 ## Objetivo
 
 Adaptar o código principal do capítulo no notebook, adicionando comentários curtos e subtítulos.
