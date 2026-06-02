@@ -1,5 +1,3 @@
-# Capítulo XX - Título do capítulo
-
 ## Objetivo
 
 Criar ou revisar o README do capítulo.
@@ -16,4 +14,4 @@ Criar ou revisar o README do capítulo.
 
 ## Arquivo
 
-`capitulos/01-introducao/README.md`
+`capitulos/xx-titulo/README.md`
