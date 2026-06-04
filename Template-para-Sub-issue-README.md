@@ -1,6 +1,6 @@
 ## Objetivo
 
-Criar ou revisar o README do capítulo.
+Criar ou Incrementar o README do capítulo.
 
 ## Tarefas
 
